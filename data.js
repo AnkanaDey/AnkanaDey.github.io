@@ -192,25 +192,25 @@ const PUBLICATIONS = [
 // ---- Presentations & Invited Talks (most recent first) --------------------
 const PRESENTATIONS = [
   {
-    title: "Early-Season Forecasting of Forest Defoliation and Its Key Drivers (Upcoming)",
+    title: "Early-Season Forecasting of Forest Defoliation and Its Key Drivers",
     venue: "The International Statistical Ecology Conference (ISEC), University of Yucatán, México",
     kind: "Talk",
     year: 2027
   },
   {
-    title: "What Do Urban Predictors Really Capture in  <em>Anopheles stephensi</em> Suitability Models? (Upcoming)",
+    title: "What Do Urban Predictors Really Capture in  <em>Anopheles stephensi</em> Suitability Models?",
     venue: "Artificial Intelligence and Mathematical Modelling Lab (AIMMLab), University of Toronto, Canada",
     kind: "Invited",
     year: 2026
   },
   {
-    title: "Predicting Eastern Spruce Budworm defoliation risk: What 40 years of data tell us about its key drivers (Upcoming)",
+    title: "Predicting Eastern Spruce Budworm defoliation risk: What 40 years of data tell us about its key drivers",
     venue: " 69-th National Forest Pest Management Forum, Ottawa, Canada",
     kind: "Talk",
     year: 2026
   },
   {
-    title: "When Urban Predictors Predict Surveillance: Rethinking Presence-Only Suitability Models for <em>Anopheles stephensi</em> in Africa (Upcoming)",
+    title: "When Urban Predictors Predict Surveillance: Rethinking Presence-Only Suitability Models for <em>Anopheles stephensi</em> in Africa",
     venue: "Applied Math Seminar, University of Ottawa, Canada",
     kind: "Talk",
     year: 2026
