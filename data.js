@@ -18,7 +18,7 @@ const SITE = {
   location: "Ottawa, Ontario, Canada",
   email: "",
   phone: "",
-  lastUpdated: "October 03, 2026",
+  lastUpdated: "December 05, 2026",
   links: {
     scholar: "",
     github: "",
