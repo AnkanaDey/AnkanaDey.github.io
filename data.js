@@ -332,7 +332,6 @@ const AWARDS = {
 const SERVICE = [
   "Vice-President, Media and Communication, Mathematics and Statistics Graduate Student Association (MSGSA) (2026–2027)",
   "Member, Mathematics and Statistics Graduate Student Association (MSGSA) (2023–2028)",
-  "Treasurer, Association de la Communauté Indienne de l’Université de Sherbrooke (ACIUS) (2021–2022)",
   "Independent Fellow, Computational Canada Biodiversity Science and Services (BIOS2) (2021–2023)",
   "Student Member, Québec Center for Biodiversity Science Canada (2021–2023)",
   "Volunteer, National Service Scheme, India (2013–2018)"
