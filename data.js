@@ -238,15 +238,14 @@ const PRESENTATIONS = [
 // ---- Teaching ---------------------------------------------------------
 // To link a future course webpage, add: page: "courses/stat-151.html"
 const TEACHING = [
+  { course: "Calculus for the Life Sciences II (MAT1332)", place: "Department of Mathematics and Statistics, University of Ottawa", term: "Winter 2026, Winter 2027", role: "Teaching Assistant" },
+  { course: "Calculus for the Life Sciences I (MAT1330)", place: "Department of Mathematics and Statistics, University of Ottawa", term: "Fall 2025, Winter 2027", role: "Teaching Assistant" },
+
   { course: "Calculus I (MAT1320)", place: "Department of Mathematics and Statistics, University of Ottawa", term: "Fall 2026", role: "Teaching Assistant" },
   { course: "Introduction to Dynamical Systems (MAT3130)", place: "Department of Mathematics & Statistics, University of Ottawa", term: "Fall 2026", role: "Grader" },
 
   { course: "Calculus II (MAT1322)", place: "Department of Mathematics and Statistics, University of Ottawa", term: "Summer 2026", role: "Teaching Assistant" },
   { course: "Calculus for the Life Sciences II (MAT1332)", place: "Department of Mathematics & Statistics, University of Ottawa", term: "Summer 2026", role: "Grader" },
-
-  { course: "Calculus for the Life Sciences II (MAT1332)", place: "Department of Mathematics and Statistics, University of Ottawa", term: "Winter 2026", role: "Teaching Assistant" },
-
-  { course: "Calculus for the Life Sciences I (MAT1330)", place: "Department of Mathematics and Statistics, University of Ottawa", term: "Fall 2025", role: "Teaching Assistant" },
 
   { course: "Applied Linear Algebra (MAT3341)", place: "Department of Mathematics & Statistics, University of Ottawa", term: "Summer 2024", role: "Grader" },
   { course: "Ordinary Differential Equations (MAT2384)", place: "Department of Mathematics & Statistics, University of Ottawa", term: "Winter 2024", role: "Grader" },
